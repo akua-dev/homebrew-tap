@@ -1,30 +1,30 @@
 # frozen_string_literal: true
 
-# Generated from the verified akua-dev/akua v0.13.16 release manifest.
+# Generated from the verified akua-dev/akua v0.13.17 release manifest.
 class Akua < Formula
   desc "CLI for building, deploying, and operating applications with Akua"
   homepage "https://docs.akua.dev"
-  version "0.13.16"
+  version "0.13.17"
 
   on_macos do
     on_arm do
-      url "https://github.com/akua-dev/akua/releases/download/v0.13.16/akua-v0.13.16-darwin-arm64.tar.gz"
-      sha256 "c976bb1ac8268b0804f4e890a80b6431ebc8b58e7b4f831d63a3139c0e7ff57e"
+      url "https://github.com/akua-dev/akua/releases/download/v0.13.17/akua-v0.13.17-darwin-arm64.tar.gz"
+      sha256 "c389cec17ae5bae25e13d7e759b600170abe525f152ddd6765928362cf2359f8"
     end
     on_intel do
-      url "https://github.com/akua-dev/akua/releases/download/v0.13.16/akua-v0.13.16-darwin-x64.tar.gz"
-      sha256 "1def4df7de1f509b3827fe7f47657c10bb4acc0d12757dd8eaf20d22a49747a6"
+      url "https://github.com/akua-dev/akua/releases/download/v0.13.17/akua-v0.13.17-darwin-x64.tar.gz"
+      sha256 "a165bf97542fe7d002fa790bae71799a8b6c1a38cc46c3a7ef93a2689e8f2af5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/akua-dev/akua/releases/download/v0.13.16/akua-v0.13.16-linux-arm64.tar.gz"
-      sha256 "99be713543d38ca06c4cd668e7169773089cfdba12c728391c8b8143000b75d8"
+      url "https://github.com/akua-dev/akua/releases/download/v0.13.17/akua-v0.13.17-linux-arm64.tar.gz"
+      sha256 "1439cea73e60ca98b09940a459d9689bc54f14123e9de390bdfe8d86dba24b0f"
     end
     on_intel do
-      url "https://github.com/akua-dev/akua/releases/download/v0.13.16/akua-v0.13.16-linux-x64.tar.gz"
-      sha256 "8851df8efaabe395edfd337af25d49021c3fa205c742d96d01cadff066887245"
+      url "https://github.com/akua-dev/akua/releases/download/v0.13.17/akua-v0.13.17-linux-x64.tar.gz"
+      sha256 "bf0fa07323ee7fe98a07a1c12549a27844b17af4c7f1903375cee0fab0dc0a8a"
     end
   end
 
